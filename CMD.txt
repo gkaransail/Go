@@ -1,0 +1,14 @@
+# 1. Navigate to your project folder
+cd your-project-folder
+
+# 2. Initialize the Go module
+go mod init github.com/your-username/your-repo-name
+
+# 3. Initialize Git
+git init -b main
+
+# 4. Add all files to the staging area
+git add .
+
+# 5. Create your first commit
+git commit -m "Initial commit: basic Go project setup"
