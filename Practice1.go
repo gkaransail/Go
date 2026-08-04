@@ -7,7 +7,9 @@ import
 )
 
 func hello(w http.ResponseWriter, r *http.Request
-) { fmt.Fprintf(w, "Hello from Go API!")} 
+) 
+
+{ fmt.Fprintf(w, "Hello from Go API! it works")} 
 
 func main() {
 http.HandleFunc("/", hello)
